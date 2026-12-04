@@ -1,0 +1,20 @@
+Package: cubbyhole
+Version: 0.1.18
+License: UNLICENSED
+Vendor: Cubbyhole
+Architecture: amd64
+Maintainer: Cubbyhole
+Installed-Size: 283274
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://github.com/semicolonconsulting/cubbyhole
+Description: Your web apps in one window
+  Your web apps in one window, each with its own sign-in and Chrome extensions.
+Filename: releases/download/v0.1.18/Cubbyhole-0.1.18-linux-amd64.deb
+Size: 102575132
+MD5sum: 72a4e69ac2b0680a155472bb5332ee92
+SHA1: fa9123aaad86e564ca1880faaec45dbb01bdd881
+SHA256: ccaac377860956c61b032949ce25a7dec51b08d533727db6937c583b18d17f2b
+SHA512: 5f69c7fd800341862af88fa7f1bd36421f3f80e56842c4116ac8add536c863be9dbd32e5c0b0586b7702d115ef2ae50aff017853fb1806692ac621c6916c5625

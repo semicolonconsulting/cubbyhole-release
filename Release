@@ -1,0 +1,20 @@
+Origin: Cubbyhole
+Label: Cubbyhole
+Suite: raw/apt
+Codename: raw/apt
+Architectures: amd64
+Date: Fri, 04 Dec 2026 23:19:25 +0000
+Description: Cubbyhole, your web apps in one window
+Acquire-By-Hash: yes
+MD5Sum:
+ 60953581e4feefd9a1d4a6ff93df3776 876 Packages
+ be1375fe5161492143f76f73a7a95a09 587 Packages.gz
+SHA1:
+ 74d6071c458ed3eecade9eefe593ca4e6cd5510c 876 Packages
+ 6458d70c0e25b2432561602c9d680cb8c7c9b0bb 587 Packages.gz
+SHA256:
+ 73a883812f00e2c19b17bd6fe02ab36d0286f0f9f9c553dca247b0c18d1cca2a 876 Packages
+ 92b262935d50d55d41a494765750166654a3bdead00c2b880d87dbc08499f217 587 Packages.gz
+SHA512:
+ 96df3d0ec1d8d1a88dd115047938e4aad627d49d631b3747165ecec8860d4ee803be9c82bcc966425231b1acb6d7b4fd2d9227162df9f5f64d167fc2344fe574 876 Packages
+ 9aa72af6da986fa92ed28b9f34945a3035181bfcaae3ed23fac04b4086cd4403a1b93b6df2ba3cf185a91d80a9ec39525bf9174bbd47317a3df5cfd512567055 587 Packages.gz
