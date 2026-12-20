@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Cubbyhole
+Label: Cubbyhole
+Suite: raw/apt
+Codename: raw/apt
+Architectures: amd64
+Date: Sun, 20 Dec 2026 03:50:06 +0000
+Description: Cubbyhole, your web apps in one window
+Acquire-By-Hash: yes
+MD5Sum:
+ 2378dc723aa52c196cd0bf1e4bb687b9 876 Packages
+ 217fe264c9d582c2109a839657aee6d9 586 Packages.gz
+SHA1:
+ dd53b39df9ef2cbd5921555a9e6f16805afc8999 876 Packages
+ d59b114a9e46aba2823553320eb1ee34904dbd46 586 Packages.gz
+SHA256:
+ b63bbd47588a2b3fb69aba25259de597cfd4acc12a192dcfb1480812f9a609d1 876 Packages
+ 697149fc4f2821c2eb54dc1264422c32208a1d2eb4c2d4f747d0673c7c65d0fb 586 Packages.gz
+SHA512:
+ 8d0fdf2eb973cabb6e9f20e35c39c66fe55aef1774a4fc43d885b966caa7f9dfdb9aee73d55b43070c20a2986a38cced570625e16c480a08df4be2aef9557eea 876 Packages
+ a0c1e162ba1979d823595496ca8dedea33d47ac0490613f20de61c577f537f6a28b1e5ba8e40ace59f440cea6c078351d00b6d6a74fb8e33bef888e0681f51cc 586 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE/SjclPHbscja/hXZZfh6rce+u0wFAmsnUG4ACgkQZfh6rce+
+u0xGZQ//SXYLaWrKSO4J0c+onMyJeSOWtQCcBge+NpgrE6R6ODrGRkpFnMau9dMO
+oBa0VYjVVP/UzwoM2fv0x37T+iE2dGCMzbEPwUbRtWBkRilI7hmS6L3B91xuN8jT
+qOMS190U1v+mjtopBgKUtMPtQc4P8uk+8Q1lnJiZXoyYnDuqNAc74nwFD3gFadz5
+zGjPXgp6E1hc/20orHuiAF8IAxNvl7OvFvjy2vlMWN0yC3UQS9Gc9oOPU4dJ9x7i
+VribhAsRzPK5geEgZ6pm0s0z+NofTfcj6c0hhsM7gGDIeiCKRr0wtM2gjJleSs0P
+WqLXYfzkpZLmzTs1QorwFAqPw8oVnMhmyGCdkAUTIHUXuv9uzLopHvuWh+8rUA+n
+3YjzWrqlPL8CHO1LM/aqeFfM41PD8PaWMR3rwa/KBH4eHwCorzyI3YGo6V3jYPOM
+C62Uz6VIBXAiZU7By74PyTFutVlbtaqzXkLD/NjTJZzrtW3uyE/a9EP0pvSZz1GS
+5XvCCgJesY6OJx+1K5QcjvFWG4rXxdN109QBvCKdL5z75eAGhfOjOsCzh1JT3Soh
+MfUL9v79Hr8+DEjdVcvPL/AbFBVuiJoQ8nDycSDiBhNI1yDiTfoOtBXgSB+pu4B5
+iPRFxoOjWyJpcOTTN3t+cog2twMjBGBR19gEkIpSChKJ++n8EU4=
+=LM8J
+-----END PGP SIGNATURE-----
